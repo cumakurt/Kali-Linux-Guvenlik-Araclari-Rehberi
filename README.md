@@ -20,13 +20,68 @@ Kali Linux araçlarını görevlerine göre düzenleyen Türkçe bir güvenlik v
 
 ## Kitapta neler var?
 
-- 10 kısım ve 44 bölümden oluşan 613 sayfalık A4 PDF.
-- 520 araç kartı, 1.523 seçenek satırı ve 850 açıklamalı komut örneği.
-- 397 açıklamalı görsel, etkileşimli içindekiler, PDF yer imleri, araç dizini ve terimler sözlüğü.
-- Ağ kaydı, disk imajı çıktısı ve bulgu raporlama üzerine üç tamamlanmış uygulama.
-- Yerelde çalıştırılan 14 örnek için doğrulama tarihi, paket sürümü ve gözlenen sonuç. Belgeyle karşılaştırılan örneklerde ilgili kaynak kartta belirtilir.
-
 Kitap, temel Linux bilgisine sahip öğrencilere, eğitmenlere ve araçların işlevini karşılaştırmak isteyen güvenlik ve adli bilişim uygulayıcılarına yöneliktir. Kurulu paket sürümünü kartta belirtilen sürümle karşılaştırmak, seçenek ve çıktı farklarını yorumlamayı kolaylaştırır.
+
+- **Okuma Rotası** · s. 3
+- **Kısım I · Temel Kavramlar, Kurulum ve Metodoloji**
+  - Bölüm 1 · Giriş: Etik Hacking ve Sızma Testi Metodolojisi · s. 7
+  - Bölüm 2 · Kali Linux Kurulumu, Güncelleme ve Ortam Hazırlığı · s. 11
+  - Bölüm 3 · Temel Ağ, İşletim Sistemi ve Kriptografi Kavramları · s. 14
+- **Kısım II · Keşif ve Bilgi Toplama (Reconnaissance)**
+  - Bölüm 4 · Ağ ve Host Keşfi · s. 19
+  - Bölüm 5 · Port Tarama ve Servis Tespiti · s. 30
+  - Bölüm 6 · DNS Keşfi ve Alan Adı İstihbaratı · s. 51
+  - Bölüm 7 · SMB/NetBIOS Paylaşım ve Windows Keşfi · s. 69
+  - Bölüm 8 · Açık Kaynak İstihbaratı (OSINT) ve Kimlik Araştırması · s. 79
+  - Bölüm 9 · Web İçerik ve Dizin Keşfi · s. 110
+  - Bölüm 10 · Zafiyet Tarama · s. 140
+- **Kısım III · Ağ Dinleme, Aldatma ve Trafik Analizi**
+  - Bölüm 11 · Paket Dinleme ve Trafik Analizi · s. 147
+  - Bölüm 12 · Ortadaki Adam (MITM) Saldırıları · s. 166
+  - Bölüm 13 · Protokol Tünelleme ve Pivotlama · s. 187
+  - Bölüm 14 · Katman 2/3 Ağ Saldırıları ve Yönlendirme · s. 212
+- **Kısım IV · Web Uygulama Güvenliği**
+  - Bölüm 15 · Web Zafiyet Tarayıcıları · s. 220
+  - Bölüm 16 · SQL Enjeksiyonu ve Veritabanı Saldırıları · s. 250
+  - Bölüm 17 · Web Shell, Yükleme ve Kalıcılık · s. 255
+- **Kısım V · Kablosuz Ağlar, Radyo Frekansı ve Donanım**
+  - Bölüm 18 · Wi-Fi Güvenliği ve Kırma · s. 260
+  - Bölüm 19 · Bluetooth ve Yakın Alan Güvenliği · s. 277
+  - Bölüm 20 · Yazılım Tanımlı Radyo (SDR) ve RF · s. 288
+- **Kısım VI · Parola, Hash ve Kimlik Bilgisi Saldırıları**
+  - Bölüm 21 · Hash Tanımlama ve Parola Profilleme · s. 297
+  - Bölüm 22 · Çevrimdışı Parola Kırma · s. 309
+  - Bölüm 23 · Çevrimiçi Kaba Kuvvet Saldırıları · s. 322
+- **Kısım VII · Active Directory ve Windows Ortamları**
+  - Bölüm 24 · Active Directory Keşfi ve Saldırıları · s. 333
+  - Bölüm 25 · Windows Kimlik Bilgisi Çıkarma ve PTH · s. 342
+  - Bölüm 26 · Yanal Hareket ve Uzak Yönetim · s. 349
+  - Bölüm 27 · Komuta ve Kontrol (C2) Çerçeveleri · s. 357
+- **Kısım VIII · Sömürü, Yük Geliştirme ve Tersine Mühendislik**
+  - Bölüm 28 · İlk Erişim ve Sömürü · s. 368
+  - Bölüm 29 · Kod Çalıştırma ve PowerShell Saldırıları · s. 380
+  - Bölüm 30 · Tersine Mühendislik ve Hata Ayıklama · s. 383
+  - Bölüm 31 · Savunmadan Kaçınma ve Steganografi · s. 410
+  - Bölüm 32 · Yetki Yükseltme · s. 422
+- **Kısım IX · Adli Bilişim, Olay Müdahale ve Raporlama**
+  - Bölüm 33 · Adli İmaj Alma ve Disk Kurtarma · s. 428
+  - Bölüm 34 · Dosya Sistemi, Bellek ve Dijital İz Analizi · s. 451
+  - Bölüm 35 · Olay Müdahale ve Bütünlük Doğrulama · s. 480
+  - Bölüm 36 · Raporlama ve İş Birliği Araçları · s. 492
+- **Kısım X · İletişim Protokolleri, Bulut, Yapay Zekâ ve Uygulama**
+  - Bölüm 37 · VoIP ve Ses Protokolleri · s. 503
+  - Bölüm 38 · SMTP, SNMP ve E-posta Güvenliği · s. 520
+  - Bölüm 39 · Cisco ve Ağ Cihazları · s. 526
+  - Bölüm 40 · SSL/TLS Değerlendirmesi · s. 532
+  - Bölüm 41 · Sistem Koruma, Sağlamlaştırma ve Laboratuvar · s. 540
+  - Bölüm 42 · Bulut, Konteyner, Kubernetes ve DevSecOps Güvenliği · s. 559
+  - Bölüm 43 · Yapay Zekâ, LLM ve MCP Güvenlik Araçları · s. 568
+  - Bölüm 44 · Uçtan Uca Laboratuvar Vaka Çalışması: Sızma Testi Yaşam Döngüsü · s. 573
+- **Ekler ve dizin**
+  - Ek A · Araç Dizin Tablosu · s. 579
+  - Ek B · Kısaltmalar ve Terimler Sözlüğü · s. 601
+  - Ek C · Doğrulanmış Uygulamalar · s. 606
+  - Konu Dizini · s. 609
 
 ## Nereden başlamalı?
 
@@ -36,27 +91,6 @@ Kitap, temel Linux bilgisine sahip öğrencilere, eğitmenlere ve araçların i�
 - **Ek B, s. 601** · Kısaltmaları ve teknik terimleri sözlükten kontrol edin.
 - **Ek C, s. 606** · Tablolar ve çıktı alıntıları üzerinden üç uygulamayı takip edin.
 - **Konu Dizini, s. 609** · Araç ve kavram adlarıyla doğrudan ilgili sayfaya geçin.
-
-## Konu kapsamı
-
-1. Temel kavramlar, kurulum ve metodoloji
-2. Keşif ve bilgi toplama
-3. Ağ dinleme, aldatma ve trafik analizi
-4. Web uygulama güvenliği
-5. Kablosuz ağlar, radyo frekansı ve donanım
-6. Parola, özet ve kimlik bilgisi güvenliği
-7. Active Directory ve Windows ortamları
-8. Zafiyet değerlendirmesi, tersine mühendislik ve hata ayıklama
-9. Adli bilişim, olay müdahale ve raporlama
-10. İletişim protokolleri, bulut, yapay zekâ ve laboratuvar vaka çalışması
-
-## Uygulamalar
-
-Ek C’deki görevler kitapta basılı örnek çıktılar üzerinden tamamlanabilir.
-
-- **Ağ trafiği** · TCP bağlantısının kuruluşuna ait üç çerçeveyi karşılaştırın.
-- **Disk imajı** · Ext2 incelemesinin dosya yolu, inode ve bütünlük özeti çıktılarını yorumlayın.
-- **Raporlama** · Ağ gözlemini ve erişim tablosundaki bulguyu dayandıkları kanıtlarla raporlayın.
 
 ## PDF bütünlüğünü doğrulama
 
