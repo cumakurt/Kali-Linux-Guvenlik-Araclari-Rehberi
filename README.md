@@ -1,6 +1,6 @@
 # Kali Linux Güvenlik Araçları Rehberi
 
-Kali Linux araçlarını görevlerine göre düzenleyen Türkçe bir güvenlik ve adli bilişim başvuru kitabı. Ağ ve olay analizi, sistem sağlamlaştırma, web güvenliği ve raporlama konularını araç kartları, kaynaklar ve çevrimdışı uygulamalarla bir araya getirir.
+Kali Linux araçlarını görevlerine göre düzenleyen Türkçe bir güvenlik ve adli bilişim başvuru rehberi. Ağ ve olay analizi, sistem sağlamlaştırma, web güvenliği ve raporlama konularını araç kartları, kaynaklar ve çevrimdışı uygulamalarla bir araya getirir.
 
 **Hazırlayan** Cuma KURT  
 **Baskı** 2.0 · Aralık 2026  
@@ -14,13 +14,13 @@ Kali Linux araçlarını görevlerine göre düzenleyen Türkçe bir güvenlik v
 
 ## Depodaki dosyalar
 
-- **[Kitabın PDF’si](./Kali-Linux-Guvenlik-Araclari-Rehberi.pdf)** · Rehberin tamamı ve metin içinde yer alan uygulama çıktıları.
+- **[Rehberin PDF’si](./Kali-Linux-Guvenlik-Araclari-Rehberi.pdf)** · Rehberin tamamı ve metin içinde yer alan uygulama çıktıları.
 - **[cover.png](./cover.png)** · Kapak sayfasının görüntüsü. README’de bu dosya kullanılır.
-- **README.md** · Kitabın kapsamı, okuma rotası ve PDF doğrulama bilgileri.
+- **README.md** · Rehberin kapsamı, okuma rotası ve PDF doğrulama bilgileri.
 
-## Kitapta neler var?
+## Rehberde neler var?
 
-Kitap, temel Linux bilgisine sahip öğrencilere, eğitmenlere ve araçların işlevini karşılaştırmak isteyen güvenlik ve adli bilişim uygulayıcılarına yöneliktir. Kurulu paket sürümünü kartta belirtilen sürümle karşılaştırmak, seçenek ve çıktı farklarını yorumlamayı kolaylaştırır.
+Rehber, temel Linux bilgisine sahip öğrencilere, eğitmenlere ve araçların işlevini karşılaştırmak isteyen güvenlik ve adli bilişim uygulayıcılarına yöneliktir. Kurulu paket sürümünü kartta belirtilen sürümle karşılaştırmak, seçenek ve çıktı farklarını yorumlamayı kolaylaştırır.
 
 - **Okuma Rotası** · s. 3
 - **Kısım I · Temel Kavramlar, Kurulum ve Metodoloji**
@@ -86,7 +86,7 @@ Kitap, temel Linux bilgisine sahip öğrencilere, eğitmenlere ve araçların i�
 ## Nereden başlamalı?
 
 - **Okuma Rotası, s. 3** · Ağ kaydı, disk incelemesi veya raporlama hedefinize göre ilgili bölüme ve uygulamaya gidin.
-- **İçindekiler, s. 4** · Kitabın konu sırasını ve bölüm bağlantılarını kullanın.
+- **İçindekiler, s. 4** · Rehberin konu sırasını ve bölüm bağlantılarını kullanın.
 - **Ek A, s. 579** · Araç adı, paket, sayfa ve örnek sayısını Araç Dizin Tablosu’ndan bulun.
 - **Ek B, s. 601** · Kısaltmaları ve teknik terimleri sözlükten kontrol edin.
 - **Ek C, s. 606** · Tablolar ve çıktı alıntıları üzerinden üç uygulamayı takip edin.
@@ -116,6 +116,6 @@ Bir teknik hata, bozuk bağlantı veya sürüm farkı için GitHub Issues üzeri
 
 ## Lisans ve marka bilgisi
 
-Kitabın künyesindeki lisans bildirimi `AGPL-3.0-only` olarak yer alır. [GNU AGPL v3 lisans metni](https://spdx.org/licenses/AGPL-3.0-only.html)
+Rehberin künyesindeki lisans bildirimi `AGPL-3.0-only` olarak yer alır. [GNU AGPL v3 lisans metni](https://spdx.org/licenses/AGPL-3.0-only.html)
 
-Kapaktaki Kali Linux ejderhası OffSec’in ticari markasıdır. Proje görsellerinin kaynakları kitaptaki ilgili altyazılarda gösterilir. [Resmî Kali Linux basın kiti](https://gitlab.com/kalilinux/documentation/press-pack), [Kali Linux marka politikası](https://www.kali.org/docs/policy/trademark/)
+Kapaktaki Kali Linux ejderhası OffSec’in ticari markasıdır. Proje görsellerinin kaynakları rehberdeki ilgili altyazılarda gösterilir. [Resmî Kali Linux basın kiti](https://gitlab.com/kalilinux/documentation/press-pack), [Kali Linux marka politikası](https://www.kali.org/docs/policy/trademark/)
