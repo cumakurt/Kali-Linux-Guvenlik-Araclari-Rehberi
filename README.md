@@ -6,9 +6,16 @@ Kali Linux araçlarını görevlerine göre düzenleyen Türkçe bir güvenlik v
 **Baskı** 2.0 · Aralık 2026  
 **Başvuru ortamı** Kali Linux `kali-rolling`, `amd64` paket envanteri
 
+<p align="center">
+  <a href="./Kali-Linux-Guvenlik-Araclari-Rehberi.pdf">
+    <img src="./cover.png" alt="Kali Linux Güvenlik Araçları Rehberi kapağı" width="460">
+  </a>
+</p>
+
 ## Depodaki dosyalar
 
 - **[Kitabın PDF’si](./Kali-Linux-Guvenlik-Araclari-Rehberi.pdf)** · Rehberin tamamı ve metin içinde yer alan uygulama çıktıları.
+- **[cover.png](./cover.png)** · Kapak sayfasının görüntüsü. README’de bu dosya kullanılır.
 - **README.md** · Kitabın kapsamı, okuma rotası ve PDF doğrulama bilgileri.
 
 ## Kitapta neler var?
