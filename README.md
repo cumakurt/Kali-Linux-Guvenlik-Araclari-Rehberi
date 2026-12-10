@@ -62,7 +62,7 @@ sha256sum Kali-Linux-Guvenlik-Araclari-Rehberi.pdf
 Beklenen çıktı
 
 ```text
-75a21baf84d168322d556a528a8c47ab900c12653bd0121dc30b24e18c99b030  Kali-Linux-Guvenlik-Araclari-Rehberi.pdf
+7ca11684f7794112decbed8ebab0a38220cc394c159fe6cb48b9fd46d334a6f1  Kali-Linux-Guvenlik-Araclari-Rehberi.pdf
 ```
 
 ## Yetkili kullanım
